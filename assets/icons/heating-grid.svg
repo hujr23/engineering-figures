@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="5 12 101 55" width="404" height="220" stroke-linecap="round" stroke-linejoin="round" data-zh="供热管网" data-aliases="热网|供热网|区域供热|供暖管网|热力管网|heating network|district heating|heat network" data-source="original">
+  <title>Heating Grid</title>
+  <path d="M16 38 L21 35 L31 35 L26 38 Z" fill="#EAEAEA" stroke="#111111" stroke-width="1.3" />
+  <path d="M26 38 L31 35 L31 59 L26 62 Z" fill="#C7C7C7" stroke="#111111" stroke-width="1.3" />
+  <path d="M16 38 L26 38 L26 62 L16 62 Z" fill="#EAEAEA" stroke="#111111" stroke-width="1.3" />
+  <path d="M76 38 L81 35 L91 35 L86 38 Z" fill="#EAEAEA" stroke="#111111" stroke-width="1.3" />
+  <path d="M86 38 L91 35 L91 59 L86 62 Z" fill="#C7C7C7" stroke="#111111" stroke-width="1.3" />
+  <path d="M76 38 L86 38 L86 62 L76 62 Z" fill="#EAEAEA" stroke="#111111" stroke-width="1.3" />
+  <path d="M9 17 L97 17 L97 33 L9 33 Z" fill="#EAEAEA" stroke="#111111" stroke-width="1.25" />
+  <path d="M9 28 L97 28 L97 32 L9 32 Z" fill="#C7C7C7" stroke="none" stroke-width="1.25" />
+  <path d="M17 15 L22 15 L22 35 L17 35 Z" fill="#FFFFFF" stroke="#111111" stroke-width="1.25" />
+  <path d="M87 15 L92 15 L92 35 L87 35 Z" fill="#FFFFFF" stroke="#111111" stroke-width="1.25" />
+  <path d="M102 25 C102 29.418 99.761 33 97 33 C94.239 33 92 29.418 92 25 C92 20.582 94.239 17 97 17 C99.761 17 102 20.582 102 25 Z" fill="#FFFFFF" stroke="#111111" stroke-width="1.25" />
+  <path d="M99.6 25 C99.6 27.761 98.436 30 97 30 C95.564 30 94.4 27.761 94.4 25 C94.4 22.239 95.564 20 97 20 C98.436 20 99.6 22.239 99.6 25 Z" fill="#414141" stroke="#111111" stroke-width="1.25" />
+  <path d="M9 38 L97 38 L97 54 L9 54 Z" fill="#EAEAEA" stroke="#111111" stroke-width="1.25" />
+  <path d="M9 49 L97 49 L97 53 L9 53 Z" fill="#C7C7C7" stroke="none" stroke-width="1.25" />
+  <path d="M17 36 L22 36 L22 56 L17 56 Z" fill="#FFFFFF" stroke="#111111" stroke-width="1.25" />
+  <path d="M87 36 L92 36 L92 56 L87 56 Z" fill="#FFFFFF" stroke="#111111" stroke-width="1.25" />
+  <path d="M102 46 C102 50.418 99.761 54 97 54 C94.239 54 92 50.418 92 46 C92 41.582 94.239 38 97 38 C99.761 38 102 41.582 102 46 Z" fill="#FFFFFF" stroke="#111111" stroke-width="1.25" />
+  <path d="M99.6 46 C99.6 48.761 98.436 51 97 51 C95.564 51 94.4 48.761 94.4 46 C94.4 43.239 95.564 41 97 41 C98.436 41 99.6 43.239 99.6 46 Z" fill="#414141" stroke="#111111" stroke-width="1.25" />
+  <path d="M70 35 C70 44.941 61.941 53 52 53 C42.059 53 34 44.941 34 35 C34 25.059 42.059 17 52 17 C61.941 17 70 25.059 70 35 Z" fill="#FFFFFF" stroke="#111111" stroke-width="1.6" />
+  <path d="M45 44 C51 37 40 33 46 26" fill="none" stroke="#111111" stroke-width="2" />
+  <path d="M52 44 C58 37 47 33 53 26" fill="none" stroke="#111111" stroke-width="2" />
+  <path d="M59 44 C65 37 54 33 60 26" fill="none" stroke="#111111" stroke-width="2" />
+  <path d="M8 64 L103 64" fill="none" stroke="#111111" stroke-width="1.65" />
+</svg>

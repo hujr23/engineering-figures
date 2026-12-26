@@ -86,6 +86,11 @@ class Board:
     def label(self,x,y,w,h,text,**kw):
         return self.node(None,(x,y,w,h),text,shape="text",**kw)
 
+    def icon(self,key,rect,query):
+        """Insert a device at its natural aspect ratio, with connectable ports."""
+        from device_icons import place
+        return place(self,key,rect,query)
+
     def port(self, point):
         if not isinstance(point[0],str):
             return self._check(point),None,None

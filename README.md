@@ -2,6 +2,20 @@
 
 从工程数据或系统描述出发，绘制可修改、可复算的论文图和答辩插图。支持中文标注。数据图保留列映射和作图参数，流程图与概念图保留图形、文本和连接关系。
 
+## 工程设备素材库
+
+[浏览独立 SVG](assets/icons/) · [按名称检索、在图中调用与新增图标](references/icons.md)
+
+首批 17 个原创图标包括建筑群、车网互动充电桩、光伏、热泵、储能罐和数据中心等。图标采用透明背景，和标签、公式、连线分开。可在 PowerPoint 中插入 SVG，也可生成 draw.io 自定义图形库。
+
+![工程设备图标预览](examples/device-icons.png)
+
+```sh
+python scripts/device_icons.py list
+python scripts/device_icons.py get "充电桩"
+python scripts/device_icons.py drawio results/devices.xml
+```
+
 ## 第二版 · 选图与核验
 
 [123 个可运行配置](references/catalog.md) 横跨八类，计入箱线图方向、坐标变换、叠加和布局等变体。所有配置均用合成数据实际导出过 PNG、PDF、SVG。29 个标注 OPJU 的模板在 Windows Origin 2024 中保存、重开并回读了数据。覆盖范围限于已列图型，不能据此推断覆盖整个 Origin 或 OriginPro 的分析、交互与插件功能。
@@ -22,6 +36,10 @@
 ![四张数据图及三张工程示意图，数值由脚本合成](examples/gallery.png)
 
 ## 在 Codex 中使用
+
+```sh
+git clone https://github.com/hujr23/engineering-figures.git $HOME/.agents/skills/engineering-figures
+```
 
 将仓库放在个人技能目录下的 `engineering-figures` 文件夹中，确保 [SKILL.md](SKILL.md) 位于该文件夹第一层。开新对话后可以直接引用 `$engineering-figures`，也可以从下面选一句改写。
 
@@ -73,6 +91,10 @@ python scripts/origin_gallery.py --demo-all --out results/29-examples.opju
 | 选择图形、布置端口和连接关系 | [流程与机理图](references/diagrams.md) |
 | 修改绘图逻辑与示例 | [数据图示例](scripts/demo_plots.py) · [工程示意图示例](scripts/demo_diagrams.py) |
 | 直接编辑示意图 | [新风控制](examples/05-ventilation.drawio) · [外墙传热](examples/06-envelope.drawio) · [光储并网](examples/07-microgrid.drawio) |
+
+## 许可证与维护
+
+本仓库的原创代码、文档、示例和设备图标采用 [MIT 许可证](LICENSE)。你可以在自己的副本上修改和再发布，须保留版权与许可声明。官方仓库由 [@hujr23](https://github.com/hujr23) 维护。欢迎通过 Issue 或 Pull Request 提出建议，由维护者决定是否合并。外部软件及引用资料沿用各自的许可。
 
 ## 设计参考
 

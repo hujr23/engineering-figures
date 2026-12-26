@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-1 3 110 71" width="440" height="284" stroke-linecap="round" stroke-linejoin="round" data-zh="季节性储能" data-aliases="季节储能|跨季节储热|季节性储热|季节储热|跨季节蓄热|跨季节储能|季节蓄热|坑式储热|蓄热水池|seasonal heat storage|pit thermal energy storage|PTES" data-source="original">
+  <title>Seasonal Storage</title>
+  <path d="M4 26 L42 10 L104 20 L70 38 Z" fill="#EAEAEA" stroke="#111111" stroke-width="1.35" />
+  <path d="M4 26 L70 38 L70 69 L4 55 Z" fill="#C7C7C7" stroke="#111111" stroke-width="1.35" />
+  <path d="M70 38 L104 20 L104 51 L70 69 Z" fill="#898989" stroke="#111111" stroke-width="1.35" />
+  <path d="M4 33 L70 45 L104 27" fill="none" stroke="#414141" stroke-width="0.85" />
+  <path d="M4 39 L70 51 L104 33" fill="none" stroke="#414141" stroke-width="0.85" />
+  <path d="M4 47 L70 59 L104 41" fill="none" stroke="#414141" stroke-width="0.85" />
+  <path d="M14 26 L64 35 L54 59 L27 53 Z" fill="#FFFFFF" stroke="#111111" stroke-width="1.35" />
+  <path d="M19 31 L60 38 L53 55 L29 51 Z" fill="#EAEAEA" stroke="#111111" stroke-width="1" />
+  <path d="M14 26 L44 14 L93 21 L64 35 Z" fill="#F5F5F5" stroke="#111111" stroke-width="1.35" />
+  <path d="M26 25 L63 31" fill="none" stroke="#414141" stroke-width="0.86" />
+  <path d="M32 22.5 L69 28.5" fill="none" stroke="#414141" stroke-width="0.86" />
+  <path d="M38 20 L75 26" fill="none" stroke="#414141" stroke-width="0.86" />
+  <path d="M79 23 L79 8 L96 8" fill="none" stroke="#111111" stroke-width="5.4" />
+  <path d="M79 23 L79 8 L96 8" fill="none" stroke="#FFFFFF" stroke-width="3.2" />
+  <path d="M87 25 L87 15 L99 15" fill="none" stroke="#111111" stroke-width="5.4" />
+  <path d="M87 25 L87 15 L99 15" fill="none" stroke="#FFFFFF" stroke-width="3.2" />
+</svg>

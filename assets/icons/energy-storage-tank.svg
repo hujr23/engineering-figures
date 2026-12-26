@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="3 -1 101 75" width="404" height="300" stroke-linecap="round" stroke-linejoin="round" data-zh="储能罐" data-aliases="蓄热罐|蓄冷罐|蓄能罐|储热罐|蓄能水罐|蓄热水箱|水蓄能|水箱|tank|storage tank|thermal storage tank" data-source="original">
+  <title>Energy Storage Tank</title>
+  <path d="M40 58 L46 58 L46 67 L40 67 Z" fill="#414141" stroke="#111111" stroke-width="1.25" />
+  <path d="M61 58 L67 58 L67 67 L61 67 Z" fill="#414141" stroke="#111111" stroke-width="1.25" />
+  <path d="M29 14 L29 59 C29 66.92 77 66.92 77 59 L77 14 Z" fill="#FFFFFF" stroke="#111111" stroke-width="1.4" />
+  <path d="M64.04 14 L64.04 64.1 Q74.6 62.72 76.22 59 L76.22 14 Z" fill="#C7C7C7" stroke="none" stroke-width="1.35" />
+  <path d="M77 14 C77 17.314 66.255 20 53 20 C39.745 20 29 17.314 29 14 C29 10.686 39.745 8 53 8 C66.255 8 77 10.686 77 14 Z" fill="#EAEAEA" stroke="#111111" stroke-width="1.4" />
+  <path d="M29 27 C29 34.92 77 34.92 77 27" fill="none" stroke="#111111" stroke-width="1.1" />
+  <path d="M29 43 C29 50.92 77 50.92 77 43" fill="none" stroke="#111111" stroke-width="1.1" />
+  <path d="M29 55 C29 62.92 77 62.92 77 55" fill="none" stroke="#111111" stroke-width="1.1" />
+  <path d="M46 7 L46 12 C46 14.64 60 14.64 60 12 L60 7 Z" fill="#FFFFFF" stroke="#111111" stroke-width="1.4" />
+  <path d="M56.22 7 L56.22 13.7 Q59.3 13.24 59.22 12 L59.22 7 Z" fill="#C7C7C7" stroke="none" stroke-width="1.35" />
+  <path d="M60 7 C60 8.105 56.866 9 53 9 C49.134 9 46 8.105 46 7 C46 5.895 49.134 5 53 5 C56.866 5 60 5.895 60 7 Z" fill="#EAEAEA" stroke="#111111" stroke-width="1.4" />
+  <path d="M29 19 L17 19 L17 29 L9 29" fill="none" stroke="#111111" stroke-width="6.2" />
+  <path d="M29 19 L17 19 L17 29 L9 29" fill="none" stroke="#FFFFFF" stroke-width="4" />
+  <path d="M77 52 L89 52 L89 43 L98 43" fill="none" stroke="#111111" stroke-width="6.2" />
+  <path d="M77 52 L89 52 L89 43 L98 43" fill="none" stroke="#FFFFFF" stroke-width="4" />
+  <path d="M9 25 L9 33" fill="none" stroke="#111111" stroke-width="2" />
+  <path d="M98 39 L98 47" fill="none" stroke="#111111" stroke-width="2" />
+  <path d="M21 68 L86 68" fill="none" stroke="#111111" stroke-width="1.5" />
+</svg>
