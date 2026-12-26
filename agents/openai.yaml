@@ -1,0 +1,4 @@
+interface:
+  display_name: "工程科研绘图"
+  short_description: "绘制 Origin 风格数据图、可编辑流程图和工程机理概念图"
+  default_prompt: "用 $engineering-figures 根据我的数据或系统描述绘制科研图，保留可编辑源文件，并核对单位、图例和流向。"

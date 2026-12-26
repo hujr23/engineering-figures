@@ -1,0 +1,49 @@
+{
+  "data": "02-room.csv",
+  "synthetic": true,
+  "mm": [
+    132,
+    83
+  ],
+  "font_pt": 10,
+  "x": "hour",
+  "step": 1,
+  "xlabel": "时刻 (h)",
+  "ylabel": "室内空气温度 (°C)",
+  "xlim": [
+    -0.6,
+    24.6
+  ],
+  "ylim": [
+    21.6,
+    27.1
+  ],
+  "xticks": [
+    0,
+    4,
+    8,
+    12,
+    16,
+    20,
+    24
+  ],
+  "legend": "above",
+  "ncol": 2,
+  "series": [
+    {
+      "y": "model",
+      "color": "#2369A1",
+      "label": "模型曲线",
+      "lw": 1.55
+    },
+    {
+      "y": "mean",
+      "kind": "scatter",
+      "label": "均值 ± 1 SD",
+      "yerr": "sd",
+      "ms": 4.4,
+      "color": "#BE492B",
+      "meaning": "每个时刻 6 次合成重复的样本标准差，分母为 5"
+    }
+  ]
+}
