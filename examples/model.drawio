@@ -1,0 +1,87 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mxfile host="app.diagrams.net">
+  <diagram name="Figure" id="figure">
+    <mxGraphModel grid="0" page="1" pageWidth="1190" pageHeight="408" pageScale="1" background="#FFFFFF" math="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="zone0" value="" style="shape=rectangle;rounded=0;whiteSpace=wrap;html=0;spacing=0;align=center;verticalAlign=middle;fillColor=#E8F3F9;strokeColor=#E8F3F9;strokeWidth=1.7;fontColor=#192F41;fontSize=18;fontFamily=Microsoft YaHei;fontStyle=0;dashed=0;dashPattern=4 3;" parent="1" vertex="1">
+          <mxGeometry x="20" y="18" width="204" height="315" as="geometry" />
+        </mxCell>
+        <mxCell id="header0" value="输入" style="shape=text;rounded=0;whiteSpace=wrap;html=0;spacing=0;align=center;verticalAlign=middle;fillColor=none;strokeColor=none;strokeWidth=1.7;fontColor=#2369A1;fontSize=24;fontFamily=Microsoft YaHei;fontStyle=1;dashed=0;dashPattern=4 3;" parent="1" vertex="1">
+          <mxGeometry x="34" y="32" width="176" height="42" as="geometry" />
+        </mxCell>
+        <mxCell id="zone1" value="" style="shape=rectangle;rounded=0;whiteSpace=wrap;html=0;spacing=0;align=center;verticalAlign=middle;fillColor=#FDF1E9;strokeColor=#FDF1E9;strokeWidth=1.7;fontColor=#192F41;fontSize=18;fontFamily=Microsoft YaHei;fontStyle=0;dashed=0;dashPattern=4 3;" parent="1" vertex="1">
+          <mxGeometry x="366" y="18" width="462" height="315" as="geometry" />
+        </mxCell>
+        <mxCell id="header1" value="预测模型" style="shape=text;rounded=0;whiteSpace=wrap;html=0;spacing=0;align=center;verticalAlign=middle;fillColor=none;strokeColor=none;strokeWidth=1.7;fontColor=#BE492B;fontSize=24;fontFamily=Microsoft YaHei;fontStyle=1;dashed=0;dashPattern=4 3;" parent="1" vertex="1">
+          <mxGeometry x="380" y="32" width="434" height="42" as="geometry" />
+        </mxCell>
+        <mxCell id="zone2" value="" style="shape=rectangle;rounded=0;whiteSpace=wrap;html=0;spacing=0;align=center;verticalAlign=middle;fillColor=#E6F5F0;strokeColor=#E6F5F0;strokeWidth=1.7;fontColor=#192F41;fontSize=18;fontFamily=Microsoft YaHei;fontStyle=0;dashed=0;dashPattern=4 3;" parent="1" vertex="1">
+          <mxGeometry x="966" y="18" width="204" height="315" as="geometry" />
+        </mxCell>
+        <mxCell id="header2" value="输出" style="shape=text;rounded=0;whiteSpace=wrap;html=0;spacing=0;align=center;verticalAlign=middle;fillColor=none;strokeColor=none;strokeWidth=1.7;fontColor=#087E75;fontSize=24;fontFamily=Microsoft YaHei;fontStyle=1;dashed=0;dashPattern=4 3;" parent="1" vertex="1">
+          <mxGeometry x="980" y="32" width="176" height="42" as="geometry" />
+        </mxCell>
+        <mxCell id="weather" value="气象预报" style="shape=rectangle;rounded=0;whiteSpace=wrap;html=0;spacing=0;align=center;verticalAlign=middle;fillColor=#FFFFFF;strokeColor=#2369A1;strokeWidth=2.3;fontColor=#192F41;fontSize=22;fontFamily=Microsoft YaHei;fontStyle=1;dashed=0;dashPattern=4 3;" parent="1" vertex="1">
+          <mxGeometry x="38" y="96" width="168" height="74" as="geometry" />
+        </mxCell>
+        <mxCell id="load" value="历史热负荷" style="shape=rectangle;rounded=0;whiteSpace=wrap;html=0;spacing=0;align=center;verticalAlign=middle;fillColor=#FFFFFF;strokeColor=#2369A1;strokeWidth=2.3;fontColor=#192F41;fontSize=22;fontFamily=Microsoft YaHei;fontStyle=1;dashed=0;dashPattern=4 3;" parent="1" vertex="1">
+          <mxGeometry x="38" y="225" width="168" height="74" as="geometry" />
+        </mxCell>
+        <mxCell id="fusion" value="特征融合" style="shape=rectangle;rounded=0;whiteSpace=wrap;html=0;spacing=0;align=center;verticalAlign=middle;fillColor=#FFFFFF;strokeColor=#BE492B;strokeWidth=2.3;fontColor=#192F41;fontSize=22;fontFamily=Microsoft YaHei;fontStyle=1;dashed=0;dashPattern=4 3;" parent="1" vertex="1">
+          <mxGeometry x="391" y="130" width="150" height="135" as="geometry" />
+        </mxCell>
+        <mxCell id="forecast" value="预测器" style="shape=rectangle;rounded=0;whiteSpace=wrap;html=0;spacing=0;align=center;verticalAlign=middle;fillColor=#FFFFFF;strokeColor=#BE492B;strokeWidth=2.3;fontColor=#192F41;fontSize=22;fontFamily=Microsoft YaHei;fontStyle=1;dashed=0;dashPattern=4 3;" parent="1" vertex="1">
+          <mxGeometry x="678" y="151" width="125" height="93" as="geometry" />
+        </mxCell>
+        <mxCell id="result" value="次日热负荷" style="shape=rectangle;rounded=0;whiteSpace=wrap;html=0;spacing=0;align=center;verticalAlign=middle;fillColor=#FFFFFF;strokeColor=#087E75;strokeWidth=2.3;fontColor=#192F41;fontSize=22;fontFamily=Microsoft YaHei;fontStyle=1;dashed=0;dashPattern=4 3;" parent="1" vertex="1">
+          <mxGeometry x="984" y="151" width="168" height="93" as="geometry" />
+        </mxCell>
+        <mxCell id="_12" edge="1" style="edgeStyle=none;rounded=0;html=0;strokeWidth=2.3;strokeColor=#192F41;dashed=0;dashPattern=4 3;endArrow=block;startArrow=none;endSize=11;startSize=11;exitX=1;exitY=0.5;exitPerimeter=0;entryX=0;entryY=0.26666666666666666;entryPerimeter=0;" parent="1" source="weather" target="fusion">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="333" y="133" />
+              <mxPoint x="333" y="166" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="edgeText0" value="气象特征" style="shape=text;rounded=0;whiteSpace=wrap;html=0;spacing=0;align=center;verticalAlign=middle;fillColor=none;strokeColor=none;strokeWidth=1.7;fontColor=#192F41;fontSize=20;fontFamily=Microsoft YaHei;fontStyle=0;dashed=0;dashPattern=4 3;" parent="1" vertex="1">
+          <mxGeometry x="207" y="85" width="125" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="_14" edge="1" style="edgeStyle=none;rounded=0;html=0;strokeWidth=2.3;strokeColor=#192F41;dashed=0;dashPattern=4 3;endArrow=block;startArrow=none;endSize=11;startSize=11;exitX=1;exitY=0.5;exitPerimeter=0;entryX=0;entryY=0.7333333333333333;entryPerimeter=0;" parent="1" source="load" target="fusion">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="333" y="262" />
+              <mxPoint x="333" y="229" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="edgeText1" value="负荷特征" style="shape=text;rounded=0;whiteSpace=wrap;html=0;spacing=0;align=center;verticalAlign=middle;fillColor=none;strokeColor=none;strokeWidth=1.7;fontColor=#192F41;fontSize=20;fontFamily=Microsoft YaHei;fontStyle=0;dashed=0;dashPattern=4 3;" parent="1" vertex="1">
+          <mxGeometry x="207" y="268" width="125" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="_16" edge="1" style="edgeStyle=none;rounded=0;html=0;strokeWidth=2.3;strokeColor=#192F41;dashed=0;dashPattern=4 3;endArrow=block;startArrow=none;endSize=11;startSize=11;exitX=1;exitY=0.5;exitPerimeter=0;entryX=0;entryY=0.5;entryPerimeter=0;" parent="1" source="fusion" target="forecast">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edgeText2" value="融合特征" style="shape=text;rounded=0;whiteSpace=wrap;html=0;spacing=0;align=center;verticalAlign=middle;fillColor=none;strokeColor=none;strokeWidth=1.7;fontColor=#192F41;fontSize=20;fontFamily=Microsoft YaHei;fontStyle=0;dashed=0;dashPattern=4 3;" parent="1" vertex="1">
+          <mxGeometry x="542" y="148" width="135" height="42" as="geometry" />
+        </mxCell>
+        <mxCell id="_18" edge="1" style="edgeStyle=none;rounded=0;html=0;strokeWidth=2.3;strokeColor=#192F41;dashed=0;dashPattern=4 3;endArrow=block;startArrow=none;endSize=11;startSize=11;exitX=1;exitY=0.5;exitPerimeter=0;entryX=0;entryY=0.5;entryPerimeter=0;" parent="1" source="forecast" target="result">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edgeText3" value="预测值" style="shape=text;rounded=0;whiteSpace=wrap;html=0;spacing=0;align=center;verticalAlign=middle;fillColor=none;strokeColor=none;strokeWidth=1.7;fontColor=#192F41;fontSize=20;fontFamily=Microsoft YaHei;fontStyle=0;dashed=0;dashPattern=4 3;" parent="1" vertex="1">
+          <mxGeometry x="814" y="148" width="154" height="42" as="geometry" />
+        </mxCell>
+        <mxCell id="_20" edge="1" style="edgeStyle=none;rounded=0;html=0;strokeWidth=2.3;strokeColor=#192F41;dashed=0;dashPattern=4 3;endArrow=block;startArrow=none;endSize=11;startSize=11;" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="504" y="368" as="sourcePoint" />
+            <mxPoint x="578" y="368" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="legend" value="数据流" style="shape=text;rounded=0;whiteSpace=wrap;html=0;spacing=0;align=center;verticalAlign=middle;fillColor=none;strokeColor=none;strokeWidth=1.7;fontColor=#192F41;fontSize=20;fontFamily=Microsoft YaHei;fontStyle=0;dashed=0;dashPattern=4 3;" parent="1" vertex="1">
+          <mxGeometry x="585" y="343" width="116" height="46" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

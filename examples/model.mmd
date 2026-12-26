@@ -1,0 +1,19 @@
+flowchart LR
+  classDef C0 fill:#E8F3F9,stroke:#24455A,color:#192F41
+  subgraph G0["输入"]
+    N0["气象预报"]:::C0
+    N1["历史热负荷"]:::C0
+  end
+  classDef C1 fill:#FDF1E9,stroke:#24455A,color:#192F41
+  subgraph G1["预测模型"]
+    N2["特征融合"]:::C1
+    N3["预测器"]:::C1
+  end
+  classDef C2 fill:#E6F5F0,stroke:#24455A,color:#192F41
+  subgraph G2["输出"]
+    N4["次日热负荷"]:::C2
+  end
+  N0 -->|"气象特征"| N2
+  N1 -->|"负荷特征"| N2
+  N2 -->|"融合特征"| N3
+  N3 -->|"预测值"| N4

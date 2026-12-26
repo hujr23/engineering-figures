@@ -1,0 +1,84 @@
+{
+  "synthetic": true,
+  "figure_type": "model architecture diagram",
+  "topic": "day-ahead district heat demand forecasting",
+  "domain": "district energy",
+  "layout": "LR",
+  "document": "two-column journal article",
+  "language": "Simplified Chinese",
+  "width": 2100,
+  "height": 970,
+  "dpi": 300,
+  "output": "editable SVG",
+  "forbidden": "no unlisted modules, legends, signals, extra numerical results or background texture",
+  "groups": [
+    {
+      "label": "输入",
+      "color": "#E8F3F9"
+    },
+    {
+      "label": "预测模型",
+      "color": "#FDF1E9"
+    },
+    {
+      "label": "输出",
+      "color": "#E6F5F0"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "weather",
+      "label": "气象预报",
+      "group": "输入"
+    },
+    {
+      "id": "load",
+      "label": "历史热负荷",
+      "group": "输入"
+    },
+    {
+      "id": "fusion",
+      "label": "特征融合",
+      "group": "预测模型"
+    },
+    {
+      "id": "forecast",
+      "label": "预测器",
+      "group": "预测模型"
+    },
+    {
+      "id": "result",
+      "label": "次日热负荷",
+      "group": "输出"
+    }
+  ],
+  "edges": [
+    {
+      "from": "weather",
+      "to": "fusion",
+      "kind": "solid",
+      "meaning": "气象特征"
+    },
+    {
+      "from": "load",
+      "to": "fusion",
+      "kind": "solid",
+      "meaning": "负荷特征"
+    },
+    {
+      "from": "fusion",
+      "to": "forecast",
+      "kind": "solid",
+      "meaning": "融合特征"
+    },
+    {
+      "from": "forecast",
+      "to": "result",
+      "kind": "solid",
+      "meaning": "预测值"
+    }
+  ],
+  "legend": {
+    "solid": "数据流"
+  }
+}

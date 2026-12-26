@@ -2,6 +2,23 @@
 
 从工程数据或系统描述出发，绘制可修改、可复算的论文图和答辩插图。支持中文标注。数据图保留列映射和作图参数，流程图与概念图保留图形、文本和连接关系。
 
+## 第二版 · 选图与核验
+
+[123 个可运行配置](references/catalog.md) 横跨八类，计入箱线图方向、坐标变换、叠加和布局等变体。所有配置均用合成数据实际导出过 PNG、PDF、SVG。29 个标注 OPJU 的模板在 Windows Origin 2024 中保存、重开并回读了数据。覆盖范围限于已列图型，不能据此推断覆盖整个 Origin 或 OriginPro 的分析、交互与插件功能。
+
+![风玫瑰、雨云、剖面、误差棒和其他配置](examples/charts.png)
+
+| 任务 | 用法 |
+| --- | --- |
+| 用自己的 CSV、Excel 或 XYZ 网格作图 | [列映射、统计定义与虚拟矩阵](references/gallery.md) |
+| 查看单个图型是否能保存为 OPJU | [按中文名称和代码查表](references/catalog.md) |
+| 画机理图、流程图、定义图或架构图 | [七段槽位、真实模型图片查证与出图后七项审查](references/scientific-diagram.md) |
+| 复用供热预测模型示意 | [术语与边清单](examples/model.json) · [draw.io](examples/model.drawio) · [Mermaid](examples/model.mmd) · [Graphviz](examples/model.dot) |
+
+![次日热负荷预测的合成架构示意](examples/model.png)
+
+### 工程实例
+
 ![四张数据图及三张工程示意图，数值由脚本合成](examples/gallery.png)
 
 ## 在 Codex 中使用
@@ -22,6 +39,13 @@
 
 ```sh
 python -m pip install -r requirements.txt
+python scripts/charts.py --list
+python scripts/charts.py --demo windrose --out results/wind
+python scripts/charts.py --demo surface --out results/surface
+python scripts/structure.py examples/model.json --format prompt --out results/prompt.txt
+python scripts/structure.py examples/model.json --out results/model.mmd
+python scripts/demo_model.py --out results/model
+python scripts/structure.py examples/model.json --check results/model.observed.json
 python scripts/plot.py examples/02-room.json --out results/room
 python scripts/demo_plots.py --out results/synthetic
 python scripts/demo_diagrams.py --out results/synthetic
@@ -35,9 +59,13 @@ python -m unittest discover -s tests -v
 ```sh
 python -m pip install originpro
 python scripts/origin_xy.py examples/02-room.json --out results/room-edit.opju
+python scripts/origin_gallery.py results/surface.json --out results/field.opju
+python scripts/origin_gallery.py --demo-all --out results/29-examples.opju
 ```
 
-原生脚本用于完整的数值 XY、线加点、散点及对称误差棒。字体和布局取决于 Origin 模板。部分 Origin 2024 环境的导出图在文字上方出现额外横线，交稿前请检查轴标题、图例和负号。可使用同一配置生成的矢量图排版。[OriginLab 支持讨论](https://my.originlab.com/forum/topic.asp?TOPIC_ID=48376)
+`origin_xy.py` 读取 `plot.py` 的数值 XY 配置。`origin_gallery.py` 读取 `charts.py` 的图库配置。原生字体、统计默认值和布局取决于 Origin 模板。部分 Origin 2024 环境的导出图在文字上方出现额外横线，交稿前请检查轴标题、图例和负号。可使用同一配置生成的矢量图排版。[OriginLab 支持讨论](https://my.originlab.com/forum/topic.asp?TOPIC_ID=48376)
+
+测试默认创建每一个图型。将环境变量 `FULL_RENDER` 设为 `1` 后再运行测试，可对每个模板执行完整导出。原生 Origin 需另外运行上面的 `--demo-all` 命令。`structure.py --check` 比较两份独立的结构清单，文献、实际图面和语义仍需人工或由 Agent 核查。
 
 | 用途 | 入口 |
 | --- | --- |

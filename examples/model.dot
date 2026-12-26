@@ -1,0 +1,20 @@
+digraph Study {
+  rankdir=LR;
+  node [fontname="Microsoft YaHei", style=filled, color="#24455A", fillcolor="white"];
+  edge [fontname="Microsoft YaHei", color="#24455A"];
+  subgraph cluster_0 { label="输入"; fontname="Microsoft YaHei";
+    N0 [label="气象预报", shape=box, fillcolor="#E8F3F9"];
+    N1 [label="历史热负荷", shape=box, fillcolor="#E8F3F9"];
+  }
+  subgraph cluster_1 { label="预测模型"; fontname="Microsoft YaHei";
+    N2 [label="特征融合", shape=box, fillcolor="#FDF1E9"];
+    N3 [label="预测器", shape=box, fillcolor="#FDF1E9"];
+  }
+  subgraph cluster_2 { label="输出"; fontname="Microsoft YaHei";
+    N4 [label="次日热负荷", shape=box, fillcolor="#E6F5F0"];
+  }
+  N0 -> N2 [arrowhead=normal, style=solid, label="气象特征"];
+  N1 -> N2 [arrowhead=normal, style=solid, label="负荷特征"];
+  N2 -> N3 [arrowhead=normal, style=solid, label="融合特征"];
+  N3 -> N4 [arrowhead=normal, style=solid, label="预测值"];
+}
