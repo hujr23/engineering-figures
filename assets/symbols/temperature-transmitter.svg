@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" stroke-linecap="butt" stroke-linejoin="round" data-zh="温度变送器" data-aliases="温度测量变送器|TT" data-group="测控与人居" data-order="49" data-class="scheme" data-ref="ANSI/ISA-5.1-2024 · GB/T 20063.6-2006" data-ports="tap:50,100 sig:50,0" data-source="original">
+  <title>Temperature transmitter</title>
+  <desc>tap 为被测端，sig 表示测量信号。图中省略位号和供电，按项目仪表表核对。</desc>
+  <circle cx="50" cy="50" r="32" stroke="#142A39" fill="none" stroke-width="3" />
+  <text x="50" y="60.85" font-family="Arial, sans-serif" font-size="31" fill="#142A39" text-anchor="middle">TT</text>
+  <path d="M50 0 L50 18 M50 82 L50 100" stroke="#142A39" fill="none" stroke-width="3" />
+</svg>

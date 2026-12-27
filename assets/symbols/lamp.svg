@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" stroke-linecap="butt" stroke-linejoin="round" data-zh="灯" data-aliases="指示灯|电灯|信号灯" data-group="元件与电源" data-order="24" data-class="entry" data-ref="GB/T 4728.8-2022 · IEC 60617 S00965" data-ports="a:0,50 b:100,50" data-source="original">
+  <title>Lamp</title>
+  <desc>通用灯符号。颜色和闪烁含义由项目图例规定。</desc>
+  <path d="M0 50 L22 50 M78 50 L100 50 M30.2 30.2 L69.8 69.8 M30.2 69.8 L69.8 30.2" stroke="#142A39" fill="none" stroke-width="3" />
+  <circle cx="50" cy="50" r="28" stroke="#142A39" fill="none" stroke-width="3" />
+</svg>

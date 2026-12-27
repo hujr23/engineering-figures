@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" stroke-linecap="butt" stroke-linejoin="round" data-zh="隔离开关" data-aliases="QS|隔离刀闸|刀闸|isolator" data-group="开关与控制" data-order="14" data-class="entry" data-ref="GB/T 4728.7-2022 · IEC 60617 S00288" data-ports="a:50,0 b:50,100" data-source="original">
+  <title>Disconnector</title>
+  <desc>本图为断开状态，固定触端带短横线。不推断开关的分断能力或运行状态。</desc>
+  <path d="M50 0 L50 29 M50 100 L50 71 L26 26" stroke="#142A39" fill="none" stroke-width="3" />
+  <path d="M39 29 L61 29" stroke="#142A39" fill="none" stroke-width="3" />
+</svg>

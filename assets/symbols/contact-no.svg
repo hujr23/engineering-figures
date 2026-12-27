@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" stroke-linecap="butt" stroke-linejoin="round" data-zh="常开触点" data-aliases="NO|动合触点|常开接点|make contact" data-group="开关与控制" data-order="17" data-class="entry" data-ref="GB/T 4728.7-2022 · IEC 60617 S00227" data-ports="a:50,0 b:50,100" data-source="original">
+  <title>Normally open contact</title>
+  <desc>画未动作时的状态。不能将常开与实测开位混为一谈。</desc>
+  <path d="M50 0 L50 29 M50 100 L50 71 L26 26" stroke="#142A39" fill="none" stroke-width="3" />
+</svg>

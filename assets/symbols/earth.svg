@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" stroke-linecap="butt" stroke-linejoin="round" data-zh="接地" data-aliases="地|大地|接地一般符号|GND|ground" data-group="电网与连接" data-order="11" data-class="entry" data-ref="GB/T 4728.2-2018 · IEC 60617 S00200" data-ports="p:50,0" data-source="original">
+  <title>Earth</title>
+  <desc>一般接地。保护接地、机壳和信号参考点需要分别核实。</desc>
+  <path d="M50 0 L50 56 M15 56 L85 56 M26 68 L74 68 M37 80 L63 80" stroke="#142A39" fill="none" stroke-width="3" />
+</svg>

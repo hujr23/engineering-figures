@@ -17,6 +17,7 @@ class Board:
         self.w, self.h, self.mm = width, height, mm
         self.scale = mm*MM*72/width
         self.shapes, self.texts = {}, []
+        self.symbol_ports = {}
         self.seq = 0
         self.xml = ET.Element("mxfile",host="app.diagrams.net")
         graph = element(element(self.xml,"diagram",name="Figure",id="figure"),
@@ -91,20 +92,34 @@ class Board:
         from device_icons import place
         return place(self,key,rect,query)
 
+    def symbol(self,key,rect,query,*,rotate=0,color="#142A39"):
+        """Fit a schematic symbol. Its named ports rotate clockwise with the geometry."""
+        from schematic_symbols import place
+        return place(self,key,rect,query,rotate,color)
+
     def port(self, point):
         if not isinstance(point[0],str):
             return self._check(point),None,None
         name,side = point
         if name not in self.shapes:
             raise ValueError(f"Unknown endpoint {name}")
-        u,v = PORTS[side] if isinstance(side,str) else side
+        if name in self.symbol_ports:
+            pins=self.symbol_ports[name]
+            if not isinstance(side,str) or side not in pins:
+                expected=', '.join(pins) or 'no wiring ports'
+                raise ValueError(f"Invalid port {name}.{side} ({expected})")
+            u,v=pins[side]
+        else:
+            u,v = PORTS[side] if isinstance(side,str) else side
         if not (0<=u<=1 and 0<=v<=1):
             raise ValueError("Ports must be fractional coordinates in [0,1]")
         x,y,w,h=self.shapes[name]
         return (x+w*u,y+h*v),name,(u,v)
 
-    def wire(self,start,stop,*,via=(),color=INK,lw=2,dash=False,arrow="end",head=10):
+    def wire(self,start,stop,*,via=(),color=INK,lw=2,dash=False,arrow=None,head=10):
         """Use ('id','E') or ('id',(1,.3)) ports for connectors that follow moved nodes."""
+        if arrow is None:
+            arrow="none" if any(p[0] in self.symbol_ports for p in (start,stop)) else "end"
         if arrow not in ("none","both","end","start"):
             raise ValueError(arrow)
         key=self._id()

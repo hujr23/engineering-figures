@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" stroke-linecap="butt" stroke-linejoin="round" data-zh="常闭触点" data-aliases="NC|动断触点|常闭接点|break contact" data-group="开关与控制" data-order="18" data-class="entry" data-ref="GB/T 4728.7-2022 · IEC 60617 S00229" data-ports="a:50,0 b:50,100" data-source="original">
+  <title>Normally closed contact</title>
+  <desc>画未动作时的状态。闭合的动触片接到静触端。</desc>
+  <path d="M50 0 L50 32 L63 32 M50 100 L50 71 L66 23" stroke="#142A39" fill="none" stroke-width="3" />
+</svg>

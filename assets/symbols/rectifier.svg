@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" stroke-linecap="butt" stroke-linejoin="round" data-zh="整流器" data-aliases="AC/DC|ACDC|交流转直流" data-group="变流与绕组" data-order="25" data-class="entry" data-ref="GB/T 4728.6-2022 · IEC 60617 S00894" data-ports="ac:0,50 dc:100,50" data-source="original">
+  <title>Rectifier</title>
+  <desc>交流侧在左，直流侧在右。符号不指定桥型和开关器件。</desc>
+  <path d="M16 16 L84 16 L84 84 L16 84 Z" stroke="#142A39" fill="none" stroke-width="3" />
+  <path d="M0 50 L16 50 M16 84 L84 16 M84 50 L100 50" stroke="#142A39" fill="none" stroke-width="3" />
+  <path d="M23 35 C30 18 39 52 46 35" stroke="#142A39" fill="none" stroke-width="3" />
+  <path d="M53 62 L77 62 M53 70 L59 70 M62 70 L68 70 M71 70 L77 70" stroke="#142A39" fill="none" stroke-width="2.5" />
+</svg>

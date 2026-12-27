@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" stroke-linecap="butt" stroke-linejoin="round" data-zh="空气过滤器" data-aliases="过滤网|过滤器|风过滤器" data-group="通风与空调" data-order="44" data-class="scheme" data-ref="GB/T 50114-2010 §3.2、§3.3" data-ports="a:0,50 b:100,50" data-source="original">
+  <title>Air filter</title>
+  <desc>空气处理段示意，过滤级别和阻力另标。</desc>
+  <path d="M0 50 L16 50 M84 50 L100 50" stroke="#142A39" fill="none" stroke-width="3" />
+  <path d="M16 23 L84 23 L84 77 L16 77 Z" stroke="#142A39" fill="none" stroke-width="3" />
+  <path d="M20 67 L32 32 L44 68 L56 32 L68 68 L80 33" stroke="#142A39" fill="none" stroke-width="2.4" />
+</svg>

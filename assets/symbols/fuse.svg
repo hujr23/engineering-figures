@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" stroke-linecap="butt" stroke-linejoin="round" data-zh="熔断器" data-aliases="FU|保险丝|熔丝" data-group="开关与控制" data-order="15" data-class="entry" data-ref="GB/T 4728.7-2022 · IEC 60617 S00362" data-ports="a:50,0 b:50,100" data-source="original">
+  <title>Fuse</title>
+  <desc>熔断器本体用贯穿矩形的直线表示。</desc>
+  <path d="M41 23 L59 23 L59 77 L41 77 Z" stroke="#142A39" fill="none" stroke-width="3" />
+  <path d="M50 0 L50 100" stroke="#142A39" fill="none" stroke-width="3" />
+</svg>

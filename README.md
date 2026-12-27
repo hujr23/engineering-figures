@@ -2,6 +2,28 @@
 
 从工程数据或系统描述出发，绘制可修改、可复算的论文图和答辩插图。支持中文标注。数据图保留列映射和作图参数，流程图与概念图保留图形、文本和连接关系。
 
+适用方向包括土木工程、建筑环境与能源应用工程、区域能源系统、城乡能源系统、人居环境工程、电力系统分析，以及电机系、电气工程及其自动化。
+
+## 工程图形符号库
+
+用设备外形解释模型组成，用简图符号解释端口、连接和约束。两套 SVG 分开存放。例如，模型架构中的管网水泵有泵体和电机。水系统简图中的循环泵则直接标明进出口。
+
+[60 个符号总览](examples/symbol-atlas.png) · [按专业查名称和端口](references/symbol-index.md) · [独立 SVG](assets/symbols/) · [draw.io 图形库](examples/engineering-symbols.xml) · [单线图源文件](examples/single-line.drawio)
+
+![含发电机、双绕组变压器、母线和三绕组变压器的单线图](examples/single-line.png)
+
+电气符号包含双绕组、三绕组变压器及 G、M、GS、MS 电机，另有开关、电源、变流、仪表等。暖通和能源系统可查泵阀、换热器、储热和风路。人居环境与土木可查测点、支座及荷载。图形支持四个方向，连接线绑定具名端口。标记类符号不虚构接线。
+
+```sh
+python scripts/schematic_symbols.py list 变压器
+python scripts/schematic_symbols.py info 3WT
+python scripts/schematic_symbols.py get 发电机
+python scripts/schematic_symbols.py drawio results/symbols.xml
+python scripts/demo_symbols.py --out results/diagrams
+```
+
+在 draw.io 中通过“文件 → 打开库 → 设备”载入 XML。参阅 [标准依据和校核方法](references/symbols.md)。首批包含 32 个可追溯 IEC 条目的图形、15 个专业简图和 13 个约定图例。符号由本项目独立绘制，适用于科研和教学。设计交付需按项目采用的标准版本、图例和原始接线复核。
+
 ## 工程设备素材库
 
 [浏览独立 SVG](assets/icons/) · [按名称检索、在图中调用与新增图标](references/icons.md)
@@ -51,6 +73,10 @@ git clone https://github.com/hujr23/engineering-figures.git $HOME/.agents/skills
 
 > 用 $engineering-figures 画含光伏、储能、并网点和建筑负荷的单线示意图。标清交直流边界和允许的功率方向。
 
+> 用 $engineering-figures 把这张电力系统单线图重绘成 draw.io。保留母线编号、三绕组变压器的每个端口、开关状态和方向，不添加原图没有的潮流箭头。
+
+> 用 $engineering-figures 画两张配套图。架构图用水泵和蓄热罐的设备外形，热网简图用可接管的符号，换热器一次侧和二次侧不能连通。
+
 ## 用 Python 复现
 
 建议使用 Python 3.11 或 3.12 和支持中文的字体，如微软雅黑或 Noto Sans CJK SC。在仓库根目录的独立环境运行。脚本只读指定数据，常规绘图无需 Origin。
@@ -94,7 +120,7 @@ python scripts/origin_gallery.py --demo-all --out results/29-examples.opju
 
 ## 许可证与维护
 
-本仓库的原创代码、文档、示例和设备图标采用 [MIT 许可证](LICENSE)。你可以在自己的副本上修改和再发布，须保留版权与许可声明。官方仓库由 [@hujr23](https://github.com/hujr23) 维护。欢迎通过 Issue 或 Pull Request 提出建议，由维护者决定是否合并。外部软件及引用资料沿用各自的许可。
+本仓库的原创代码、文档、示例、独立绘制的图形符号和设备图标采用 [MIT 许可证](LICENSE)。你可以在自己的副本上修改和再发布，须保留版权与许可声明。官方仓库由 [@hujr23](https://github.com/hujr23) 维护。欢迎通过 Issue 或 Pull Request 提出建议，由维护者决定是否合并。标准原文、标准数据库、外部软件及引用资料沿用各自的许可。
 
 ## 设计参考
 

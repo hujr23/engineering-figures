@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" stroke-linecap="butt" stroke-linejoin="round" data-zh="三绕组变压器" data-aliases="三圈变压器|三绕组|三绕组主变|三卷变压器|3WT|3-winding transformer" data-group="变压器与电机" data-order="2" data-class="entry" data-ref="GB/T 4728.6-2022 · IEC 60617 S00844" data-ports="w1:50,0 w2:32,100 w3:68,100" data-source="original">
+  <title>Three-winding transformer</title>
+  <desc>单线形式。w1 在上，w2 在左下，w3 在右下，三者电压、接线组别和相序由原图指定。</desc>
+  <path d="M50 0 L50 9 M32 84 L32 100 M68 84 L68 100" stroke="#142A39" fill="none" stroke-width="3" />
+  <circle cx="50" cy="31" r="22" stroke="#142A39" fill="none" stroke-width="3" />
+  <circle cx="32" cy="62" r="22" stroke="#142A39" fill="none" stroke-width="3" />
+  <circle cx="68" cy="62" r="22" stroke="#142A39" fill="none" stroke-width="3" />
+</svg>

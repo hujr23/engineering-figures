@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" stroke-linecap="butt" stroke-linejoin="round" data-zh="母线" data-aliases="bus|汇流排|母排|电力母线" data-group="电网与连接" data-order="8" data-class="scheme" data-ref="GB/T 4728.3-2018" data-ports="a:0,50 b:25,50 c:50,50 d:75,50 e:100,50" data-source="original" data-passages="a,b,c,d,e">
+  <title>Busbar</title>
+  <desc>同一根连续母线上各接点等电位。分段时另设母线和联络设备。</desc>
+  <path d="M0 50 L100 50" stroke="#142A39" fill="none" stroke-width="7" />
+</svg>

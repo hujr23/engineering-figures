@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" stroke-linecap="butt" stroke-linejoin="round" data-zh="交叉不连接" data-aliases="无连接交叉|crossing|跨线|不相连" data-group="电网与连接" data-order="10" data-class="legend" data-ref="本库跨线图例" data-ports="n:50,0 e:100,50 s:50,100 w:0,50" data-source="original" data-passages="n,s w,e">
+  <title>Unconnected crossing</title>
+  <desc>跨线弧表示东西向与南北向两条独立线路。图上没有连接点。</desc>
+  <path d="M50 0 L50 33 M50 45 L50 100 M0 50 L39 50 C39 35 61 35 61 50 L100 50" stroke="#142A39" fill="none" stroke-width="3" />
+</svg>

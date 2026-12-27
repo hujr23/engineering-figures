@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" stroke-linecap="butt" stroke-linejoin="round" data-zh="换热器" data-aliases="热交换器|水水换热器|换热站换热器|HX" data-group="热网与水系统" data-order="41" data-class="scheme" data-ref="GB/T 20063.11-2006 · GB/T 50114-2010 §3.3" data-ports="a1:0,50 a2:100,50 b1:50,0 b2:50,100" data-source="original" data-passages="a1,a2 b1,b2">
+  <title>Heat exchanger</title>
+  <desc>a1 与 a2 属于同一回路，b1 与 b2 属于另一回路。两侧换热且介质隔离。</desc>
+  <circle cx="50" cy="50" r="30" stroke="#142A39" fill="none" stroke-width="3" />
+  <path d="M50 0 L50 20 M50 80 L50 100 M0 50 L20 50 L35 35 L65 65 L80 50 L100 50" stroke="#142A39" fill="none" stroke-width="3" />
+</svg>

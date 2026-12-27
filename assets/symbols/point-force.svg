@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" stroke-linecap="butt" stroke-linejoin="round" data-zh="集中力" data-aliases="集中荷载|集中力荷载|点荷载|point force" data-group="结构与荷载" data-order="58" data-class="legend" data-ref="平面结构力学计算简图" data-ports="tip:50,96" data-source="original">
+  <title>Point load</title>
+  <desc>箭头尖端为受力点。力值、单位和方向须从原题读取。</desc>
+  <path d="M50 6 L50 82" stroke="#142A39" fill="none" stroke-width="3" />
+  <path d="M43 76 L50 96 L57 76 Z" stroke="#142A39" fill="#142A39" stroke-width="1.6" />
+</svg>

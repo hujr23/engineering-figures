@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" stroke-linecap="butt" stroke-linejoin="round" data-zh="电动调节阀" data-aliases="电动阀|电动二通阀|调节阀|motorized valve" data-group="热网与水系统" data-order="40" data-class="scheme" data-ref="GB/T 20063.8-2006 · GB/T 6567.4-2008" data-ports="a:0,50 b:100,50 ctrl:50,3" data-source="original">
+  <title>Motor-operated valve</title>
+  <desc>M 是执行机构示意。a、b 为水路，ctrl 表示控制关系，省略电源。</desc>
+  <path d="M0 50 L23 50 M77 50 L100 50 M23 32 L77 68 L77 32 L23 68 Z" stroke="#142A39" fill="none" stroke-width="3" />
+  <path d="M50 29 L50 50" stroke="#142A39" fill="none" stroke-width="3" />
+  <path d="M34 3 L66 3 L66 29 L34 29 Z" stroke="#142A39" fill="none" stroke-width="3" />
+  <text x="50" y="23.0" font-family="Arial, sans-serif" font-size="20" fill="#142A39" text-anchor="middle">M</text>
+</svg>

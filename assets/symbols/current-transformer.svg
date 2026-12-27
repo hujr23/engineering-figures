@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" stroke-linecap="butt" stroke-linejoin="round" data-zh="电流互感器" data-aliases="CT|TA|电流互感" data-group="电网与连接" data-order="7" data-class="entry" data-ref="GB/T 4728.6-2022 · IEC 60617 S00850" data-ports="p1:35,0 p2:35,100 s:100,50" data-source="original" data-passages="p1,p2">
+  <title>Current transformer</title>
+  <desc>p1 至 p2 是一次导体，s 是二次回路的单线引出。不要把二次回路接到一次导体。</desc>
+  <path d="M35 0 L35 100 M64 50 L100 50 M72 59 L82 41 M82 59 L92 41" stroke="#142A39" fill="none" stroke-width="3" />
+  <circle cx="40" cy="50" r="24" stroke="#142A39" fill="none" stroke-width="3" />
+</svg>

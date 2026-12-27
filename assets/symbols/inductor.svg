@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" stroke-linecap="butt" stroke-linejoin="round" data-zh="电感" data-aliases="L|线圈|电感器|coil|绕组" data-group="元件与电源" data-order="21" data-class="entry" data-ref="GB/T 4728.4-2018 · IEC 60617 S00583" data-ports="a:0,50 b:100,50" data-source="original">
+  <title>Inductor</title>
+  <desc>单个绕组，不表示铁芯、耦合或抽头。</desc>
+  <path d="M0 50 L14 50 C14 38 32 38 32 50 C32 38 50 38 50 50 C50 38 68 38 68 50 C68 38 86 38 86 50 L100 50" stroke="#142A39" fill="none" stroke-width="3" />
+</svg>

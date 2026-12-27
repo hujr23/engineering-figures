@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" stroke-linecap="butt" stroke-linejoin="round" data-zh="星形接法" data-aliases="Y|星接|Y接|星形绕组|wye" data-group="变流与绕组" data-order="29" data-class="entry" data-ref="GB/T 4728.6-2022 · IEC 60617 S00808" data-ports="" data-source="original">
+  <title>Star winding</title>
+  <desc>绕组接法标记，嵌入绕组图形内使用。没有中性点引出标记。</desc>
+  <path d="M20 25 L50 50 L80 25 M50 50 L50 86" stroke="#142A39" fill="none" stroke-width="3" />
+</svg>

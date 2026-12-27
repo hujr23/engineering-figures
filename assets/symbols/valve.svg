@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" stroke-linecap="butt" stroke-linejoin="round" data-zh="二通阀" data-aliases="普通阀|阀门|两通阀|阀" data-group="热网与水系统" data-order="38" data-class="scheme" data-ref="GB/T 20063.8-2006 · GB/T 6567.4-2008" data-ports="a:0,50 b:100,50" data-source="original">
+  <title>Two-way valve</title>
+  <desc>二接口阀体示意，不指定形式、开度或执行机构。</desc>
+  <path d="M0 50 L23 50 M77 50 L100 50 M23 32 L77 68 L77 32 L23 68 Z" stroke="#142A39" fill="none" stroke-width="3" />
+</svg>

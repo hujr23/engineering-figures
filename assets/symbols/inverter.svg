@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" stroke-linecap="butt" stroke-linejoin="round" data-zh="逆变器" data-aliases="DC/AC|DCAC|直流转交流|光伏逆变器" data-group="变流与绕组" data-order="26" data-class="entry" data-ref="GB/T 4728.6-2022 · IEC 60617 S00896" data-ports="dc:0,50 ac:100,50" data-source="original">
+  <title>Inverter</title>
+  <desc>直流侧在左，交流侧在右。双向储能变流器须单独说明双向功能。</desc>
+  <path d="M16 16 L84 16 L84 84 L16 84 Z" stroke="#142A39" fill="none" stroke-width="3" />
+  <path d="M0 50 L16 50 M16 84 L84 16 M84 50 L100 50" stroke="#142A39" fill="none" stroke-width="3" />
+  <path d="M23 30 L47 30 M23 38 L29 38 M32 38 L38 38 M41 38 L47 38" stroke="#142A39" fill="none" stroke-width="2.5" />
+  <path d="M54 65 C61 48 70 82 77 65" stroke="#142A39" fill="none" stroke-width="3" />
+</svg>

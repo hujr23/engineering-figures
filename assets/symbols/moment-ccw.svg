@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" stroke-linecap="butt" stroke-linejoin="round" data-zh="逆时针力矩" data-aliases="集中力偶|力矩|弯矩荷载|弯矩|moment|力偶" data-group="结构与荷载" data-order="60" data-class="legend" data-ref="平面结构力学计算简图" data-ports="center:50,50" data-source="original">
+  <title>Counterclockwise moment</title>
+  <desc>箭头为逆时针。旋转图形不会改变转向，顺时针力矩应另画。</desc>
+  <path d="M77 33 C59 6 18 20 18 50 C18 82 61 94 78 66" stroke="#142A39" fill="none" stroke-width="3" />
+  <path d="M65 66 L82 58 L80 77 Z" stroke="#142A39" fill="#142A39" stroke-width="1" />
+</svg>

@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" stroke-linecap="butt" stroke-linejoin="round" data-zh="三角形接法" data-aliases="Δ|三角接|三角形绕组|delta" data-group="变流与绕组" data-order="30" data-class="entry" data-ref="GB/T 4728.6-2022 · IEC 60617 S00806" data-ports="" data-source="original">
+  <title>Delta winding</title>
+  <desc>绕组接法标记，嵌入绕组图形内使用。不要由接法推断时钟号。</desc>
+  <path d="M50 17 L14 79.35 L86 79.35 Z" stroke="#142A39" fill="none" stroke-width="3" />
+</svg>

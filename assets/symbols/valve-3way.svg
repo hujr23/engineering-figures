@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" stroke-linecap="butt" stroke-linejoin="round" data-zh="三通阀" data-aliases="三向阀|3-way valve|三通调节阀" data-group="热网与水系统" data-order="39" data-class="scheme" data-ref="GB/T 20063.8-2006 · GB/T 6567.4-2008" data-ports="a:0,50 b:100,50 c:50,100" data-source="original">
+  <title>Three-way valve</title>
+  <desc>三接口未预设混流或分流。公共端和开度应查阀表。</desc>
+  <path d="M0 50 L23 50 M77 50 L100 50 M23 32 L77 68 L77 32 L23 68 Z" stroke="#142A39" fill="none" stroke-width="3" />
+  <path d="M50 50 L32 77 L68 77 Z M50 77 L50 100" stroke="#142A39" fill="none" stroke-width="3" />
+</svg>

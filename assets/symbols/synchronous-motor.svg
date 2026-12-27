@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" stroke-linecap="butt" stroke-linejoin="round" data-zh="同步电动机" data-aliases="MS|同步马达" data-group="变压器与电机" data-order="6" data-class="entry" data-ref="GB/T 4728.6-2022 · IEC 60617 S00819 / A00125" data-ports="p:50,0" data-source="original">
+  <title>Synchronous motor</title>
+  <desc>圈内 MS 表示同步电动机。p 为单线电气连接，未给出相数、中性点或励磁接线。</desc>
+  <path d="M50 0 L50 19" stroke="#142A39" fill="none" stroke-width="3" />
+  <circle cx="50" cy="53" r="34" stroke="#142A39" fill="none" stroke-width="3" />
+  <text x="50" y="63.85" font-family="Arial, sans-serif" font-size="31" fill="#142A39" text-anchor="middle">MS</text>
+</svg>

@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" stroke-linecap="butt" stroke-linejoin="round" data-zh="风阀" data-aliases="调节风阀|风量调节阀|风门" data-group="通风与空调" data-order="45" data-class="scheme" data-ref="GB/T 50114-2010 §3.2、§3.3" data-ports="a:0,50 b:100,50" data-source="original">
+  <title>Air damper</title>
+  <desc>风道内单叶示意，斜线不代表实测开度。</desc>
+  <path d="M0 50 L16 50 M84 50 L100 50" stroke="#142A39" fill="none" stroke-width="3" />
+  <path d="M16 23 L84 23 L84 77 L16 77 Z" stroke="#142A39" fill="none" stroke-width="3" />
+  <path d="M25 68 L75 32" stroke="#142A39" fill="none" stroke-width="3" />
+  <circle cx="50" cy="50" r="3.5" stroke="#142A39" fill="#142A39" stroke-width="3" />
+</svg>

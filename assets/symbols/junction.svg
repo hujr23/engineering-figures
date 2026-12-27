@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" stroke-linecap="butt" stroke-linejoin="round" data-zh="相连节点" data-aliases="电气连接点|连接点|接点|交叉相连|结点|node" data-group="电网与连接" data-order="9" data-class="entry" data-ref="GB/T 4728.3-2018 · IEC 60617 S00022" data-ports="n:50,0 e:100,50 s:50,100 w:0,50" data-source="original" data-passages="n,e,s,w">
+  <title>Electrical junction</title>
+  <desc>实点表示四向导体互相连通。</desc>
+  <path d="M50 0 L50 100 M0 50 L100 50" stroke="#142A39" fill="none" stroke-width="3" />
+  <circle cx="50" cy="50" r="5.4" stroke="#142A39" fill="#142A39" stroke-width="3" />
+</svg>

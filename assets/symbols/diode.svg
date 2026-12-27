@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" stroke-linecap="butt" stroke-linejoin="round" data-zh="二极管" data-aliases="diode rectifier|半导体二极管|整流二极管" data-group="元件与电源" data-order="22" data-class="entry" data-ref="GB/T 4728.5-2018 · IEC 60617 S00641" data-ports="a:0,50 k:100,50" data-source="original">
+  <title>Semiconductor diode</title>
+  <desc>k 为阴极横线侧，a 为阳极。</desc>
+  <path d="M0 50 L30 50 M30 26 L69 50 L30 74 Z M69 26 L69 74 M69 50 L100 50" stroke="#142A39" fill="none" stroke-width="3" />
+</svg>

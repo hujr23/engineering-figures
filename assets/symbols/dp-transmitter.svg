@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" stroke-linecap="butt" stroke-linejoin="round" data-zh="压差变送器" data-aliases="差压变送器|DPT|PDT" data-group="测控与人居" data-order="51" data-class="scheme" data-ref="ANSI/ISA-5.1-2024 · GB/T 20063.6-2006" data-ports="hi:38,100 lo:62,100 sig:50,0" data-source="original">
+  <title>Differential pressure transmitter</title>
+  <desc>hi、lo 为高低压取压侧，sig 表示测量信号。图中省略位号和供电，按项目仪表表核对。</desc>
+  <circle cx="50" cy="50" r="32" stroke="#142A39" fill="none" stroke-width="3" />
+  <text x="50" y="58.75" font-family="Arial, sans-serif" font-size="25" fill="#142A39" text-anchor="middle">PDT</text>
+  <path d="M50 0 L50 18 M38 79.665 L38 100 M62 79.665 L62 100" stroke="#142A39" fill="none" stroke-width="3" />
+</svg>

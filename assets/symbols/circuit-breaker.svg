@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" stroke-linecap="butt" stroke-linejoin="round" data-zh="断路器" data-aliases="QF|CB|断路器分位|断路器开位" data-group="开关与控制" data-order="13" data-class="entry" data-ref="GB/T 4728.7-2022 · IEC 60617 S00287" data-ports="a:50,0 b:50,100" data-source="original">
+  <title>Circuit breaker</title>
+  <desc>单线示例为断开状态，叉号是断路器功能标记。不要默认为实际运行状态。</desc>
+  <path d="M50 0 L50 29 M50 100 L50 71 L26 26" stroke="#142A39" fill="none" stroke-width="3" />
+  <path d="M42 21 L58 37 M42 37 L58 21" stroke="#142A39" fill="none" stroke-width="3" />
+</svg>

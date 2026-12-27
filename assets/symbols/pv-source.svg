@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" stroke-linecap="butt" stroke-linejoin="round" data-zh="光伏电源" data-aliases="PV|光伏|光伏阵列|光伏发电|solar array" data-group="变流与绕组" data-order="28" data-class="scheme" data-ref="GB/T 4728.6-2022 · 参见 IEC 60617 S00908" data-ports="dc:100,50" data-source="original">
+  <title>Photovoltaic source</title>
+  <desc>带入射光线的光伏直流端简图。并网逆变器应作为独立节点表示。</desc>
+  <path d="M26 21 L84 21 L84 79 L26 79 Z" stroke="#142A39" fill="none" stroke-width="3" />
+  <path d="M84 50 L100 50 M2 14 L20 32 M2 35 L20 53" stroke="#142A39" fill="none" stroke-width="3" />
+  <path d="M10 29 L20 32 L17 22 Z M10 50 L20 53 L17 43 Z" stroke="#142A39" fill="#142A39" stroke-width="1" />
+  <text x="55" y="48.75" font-family="Arial, sans-serif" font-size="25" fill="#142A39" text-anchor="middle">G</text>
+  <path d="M36 62 L47 62 M47 54 L61 62 L47 70 Z M61 54 L61 70 M61 62 L74 62" stroke="#142A39" fill="none" stroke-width="2.1" />
+</svg>

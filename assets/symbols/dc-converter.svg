@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" stroke-linecap="butt" stroke-linejoin="round" data-zh="直流变换器" data-aliases="DC/DC|DCDC|直流斩波器|直流变流器" data-group="变流与绕组" data-order="27" data-class="entry" data-ref="GB/T 4728.6-2022 · IEC 60617 S00893" data-ports="dc1:0,50 dc2:100,50" data-source="original">
+  <title>DC/DC converter</title>
+  <desc>两侧都是直流，不指定隔离、升降压或反向运行能力。</desc>
+  <path d="M16 16 L84 16 L84 84 L16 84 Z" stroke="#142A39" fill="none" stroke-width="3" />
+  <path d="M0 50 L16 50 M16 84 L84 16 M84 50 L100 50" stroke="#142A39" fill="none" stroke-width="3" />
+  <path d="M23 30 L47 30 M23 38 L29 38 M32 38 L38 38 M41 38 L47 38" stroke="#142A39" fill="none" stroke-width="2.5" />
+  <path d="M53 62 L77 62 M53 70 L59 70 M62 70 L68 70 M71 70 L77 70" stroke="#142A39" fill="none" stroke-width="2.5" />
+</svg>

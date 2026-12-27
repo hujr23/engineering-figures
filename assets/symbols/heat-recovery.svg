@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" stroke-linecap="butt" stroke-linejoin="round" data-zh="空气热回收" data-aliases="热回收|新排风热回收|热回收器|HRV" data-group="通风与空调" data-order="48" data-class="legend" data-ref="本库双风路图例" data-ports="a1:0,32 a2:100,32 b1:0,68 b2:100,68" data-source="original" data-passages="a1,a2 b1,b2">
+  <title>Air heat recovery</title>
+  <desc>两条风路隔离，a1 至 a2 与 b1 至 b2 不连通。未指定显热或全热。</desc>
+  <path d="M17 16 L83 16 L83 84 L17 84 Z" stroke="#142A39" fill="none" stroke-width="3" />
+  <path d="M0 32 L100 32 M0 68 L100 68 M28 50 L72 50 M39 44 L28 50 L39 56 M61 44 L72 50 L61 56" stroke="#142A39" fill="none" stroke-width="2.7" />
+</svg>

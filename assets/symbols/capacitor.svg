@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" stroke-linecap="butt" stroke-linejoin="round" data-zh="电容" data-aliases="C|电容器|无极性电容" data-group="元件与电源" data-order="20" data-class="entry" data-ref="GB/T 4728.4-2018 · IEC 60617 S00567" data-ports="a:0,50 b:100,50" data-source="original">
+  <title>Capacitor</title>
+  <desc>一般电容，未标极性。</desc>
+  <path d="M0 50 L43 50 M43 22 L43 78 M57 22 L57 78 M57 50 L100 50" stroke="#142A39" fill="none" stroke-width="3" />
+</svg>

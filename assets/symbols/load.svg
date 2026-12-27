@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" stroke-linecap="butt" stroke-linejoin="round" data-zh="负荷" data-aliases="用电负荷|电负荷|综合负荷|用电端" data-group="电网与连接" data-order="12" data-class="legend" data-ref="本库负荷图例" data-ports="p:50,0" data-source="original">
+  <title>Load</title>
+  <desc>空心三角表示负荷端。仅标拓扑时不据此判断当前有功、无功或反送方向。</desc>
+  <path d="M50 0 L50 35 M20 35 L80 35 L50 84 Z" stroke="#142A39" fill="none" stroke-width="3" />
+</svg>

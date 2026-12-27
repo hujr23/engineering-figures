@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" stroke-linecap="butt" stroke-linejoin="round" data-zh="电动机" data-aliases="M|马达|圈M" data-group="变压器与电机" data-order="4" data-class="entry" data-ref="GB/T 4728.6-2022 · IEC 60617 S00819 / A00125" data-ports="p:50,0" data-source="original">
+  <title>Motor</title>
+  <desc>圈内 M 表示电动机。p 为单线电气连接，未给出相数、中性点或励磁接线。</desc>
+  <path d="M50 0 L50 19" stroke="#142A39" fill="none" stroke-width="3" />
+  <circle cx="50" cy="53" r="34" stroke="#142A39" fill="none" stroke-width="3" />
+  <text x="50" y="67.0" font-family="Arial, sans-serif" font-size="40" fill="#142A39" text-anchor="middle">M</text>
+</svg>

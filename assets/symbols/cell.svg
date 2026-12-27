@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" stroke-linecap="butt" stroke-linejoin="round" data-zh="原电池" data-aliases="干电池|单体原电池|电池单体" data-group="元件与电源" data-order="23" data-class="entry" data-ref="GB/T 4728.6-2022 · IEC 60617 S00898" data-ports="pos:0,50 neg:100,50" data-source="original">
+  <title>Primary cell</title>
+  <desc>长线为正极，短线为负极。此处不表示储能变流器或整套电池系统。</desc>
+  <path d="M0 50 L43 50 M43 17 L43 83 M57 50 L100 50" stroke="#142A39" fill="none" stroke-width="3" />
+  <path d="M57 33 L57 67" stroke="#142A39" fill="none" stroke-width="6" />
+</svg>

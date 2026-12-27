@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" stroke-linecap="butt" stroke-linejoin="round" data-zh="有功功率表" data-aliases="W|功率表|瓦特表" data-group="电气仪表" data-order="33" data-class="entry" data-ref="GB/T 4728.8-2022 · IEC 60617 S00910 / A00144" data-ports="" data-source="original">
+  <title>Wattmeter</title>
+  <desc>指示仪表标记，不代表端子接线。回路接法、互感器及倍率按原资料。</desc>
+  <circle cx="50" cy="50" r="34" stroke="#142A39" fill="none" stroke-width="3" />
+  <text x="50" y="62.95" font-family="Arial, sans-serif" font-size="37" fill="#142A39" text-anchor="middle">W</text>
+</svg>

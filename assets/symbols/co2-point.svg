@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" stroke-linecap="butt" stroke-linejoin="round" data-zh="二氧化碳测点" data-aliases="CO₂|CO2测点|二氧化碳浓度|室内CO2" data-group="测控与人居" data-order="54" data-class="legend" data-ref="本库人居环境测点图例" data-ports="" data-source="original">
+  <title>CO2 sampling point</title>
+  <desc>菱形中心为测点位置。采样高度、时间、统计口径和单位随观测资料另标。</desc>
+  <path d="M50 6 L96 50 L50 94 L4 50 Z" stroke="#142A39" fill="none" stroke-width="3" />
+  <text x="50" y="58.75" font-family="Arial, sans-serif" font-size="25" fill="#142A39" text-anchor="middle">CO₂</text>
+</svg>

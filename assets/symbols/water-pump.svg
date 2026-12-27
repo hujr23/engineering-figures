@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" stroke-linecap="butt" stroke-linejoin="round" data-zh="循环水泵" data-aliases="泵|水泵|循环泵|管网水泵|pump" data-group="热网与水系统" data-order="37" data-class="scheme" data-ref="GB/T 20063.9-2006 · GB/T 50114-2010 §3.3" data-ports="in:0,50 out:100,50" data-source="original">
+  <title>Circulating pump</title>
+  <desc>单线原理示意，实心三角尖端指向出口。介质和流向按工况核实。</desc>
+  <path d="M0 50 L22 50 M78 50 L100 50" stroke="#142A39" fill="none" stroke-width="3" />
+  <circle cx="50" cy="50" r="28" stroke="#142A39" fill="none" stroke-width="3" />
+  <path d="M48 35 L76 50 L48 65 Z" stroke="#142A39" fill="#142A39" stroke-width="1" />
+</svg>

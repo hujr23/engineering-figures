@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" stroke-linecap="butt" stroke-linejoin="round" data-zh="加热盘管" data-aliases="加热器|热盘管|空气加热器" data-group="通风与空调" data-order="46" data-class="scheme" data-ref="GB/T 50114-2010 §3.2、§3.3" data-ports="a:0,50 b:100,50" data-source="original">
+  <title>Heating coil</title>
+  <desc>空气处理段功能示意，只画空气侧。水路和制冷剂管路应另设端口。</desc>
+  <path d="M0 50 L16 50 M84 50 L100 50" stroke="#142A39" fill="none" stroke-width="3" />
+  <path d="M16 19 L84 19 L84 81 L16 81 Z" stroke="#142A39" fill="none" stroke-width="3" />
+  <path d="M16 81 L84 19 M25 36 L43 36 M34 27 L34 45" stroke="#142A39" fill="none" stroke-width="3" />
+</svg>

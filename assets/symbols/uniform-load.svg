@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" stroke-linecap="butt" stroke-linejoin="round" data-zh="均布荷载" data-aliases="均布力|均布载荷|均布线荷载|UDL" data-group="结构与荷载" data-order="59" data-class="legend" data-ref="平面结构力学计算简图" data-ports="left:5,83 right:95,83" data-source="original">
+  <title>Uniformly distributed load</title>
+  <desc>两端限定作用区间。示意向下等强度线荷载，不代替面荷载。</desc>
+  <path d="M5 19 L95 19" stroke="#142A39" fill="none" stroke-width="3" />
+  <path d="M5 19 L5 72" stroke="#142A39" fill="none" stroke-width="2.3" />
+  <path d="M1 70 L5 83 L9 70 Z" stroke="#142A39" fill="#142A39" stroke-width="1" />
+  <path d="M27.5 19 L27.5 72" stroke="#142A39" fill="none" stroke-width="2.3" />
+  <path d="M23.5 70 L27.5 83 L31.5 70 Z" stroke="#142A39" fill="#142A39" stroke-width="1" />
+  <path d="M50 19 L50 72" stroke="#142A39" fill="none" stroke-width="2.3" />
+  <path d="M46 70 L50 83 L54 70 Z" stroke="#142A39" fill="#142A39" stroke-width="1" />
+  <path d="M72.5 19 L72.5 72" stroke="#142A39" fill="none" stroke-width="2.3" />
+  <path d="M68.5 70 L72.5 83 L76.5 70 Z" stroke="#142A39" fill="#142A39" stroke-width="1" />
+  <path d="M95 19 L95 72" stroke="#142A39" fill="none" stroke-width="2.3" />
+  <path d="M91 70 L95 83 L99 70 Z" stroke="#142A39" fill="#142A39" stroke-width="1" />
+</svg>

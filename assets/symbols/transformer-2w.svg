@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" stroke-linecap="butt" stroke-linejoin="round" data-zh="双绕组变压器" data-aliases="双圈变压器|两绕组变压器|双绕组|双绕组主变|两圈变压器|2WT|2-winding transformer" data-group="变压器与电机" data-order="1" data-class="entry" data-ref="GB/T 4728.6-2022 · IEC 60617 S00841" data-ports="w1:50,0 w2:50,100" data-source="original">
+  <title>Two-winding transformer</title>
+  <desc>单线形式。w1、w2 表示两个绕组，端口序号不指定电压或潮流方向。</desc>
+  <path d="M50 0 L50 11 M50 89 L50 100" stroke="#142A39" fill="none" stroke-width="3" />
+  <circle cx="50" cy="33" r="22" stroke="#142A39" fill="none" stroke-width="3" />
+  <circle cx="50" cy="67" r="22" stroke="#142A39" fill="none" stroke-width="3" />
+</svg>

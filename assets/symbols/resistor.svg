@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" stroke-linecap="butt" stroke-linejoin="round" data-zh="电阻" data-aliases="R|电阻器|电阻元件" data-group="元件与电源" data-order="19" data-class="entry" data-ref="GB/T 4728.4-2018 · IEC 60617 S00555" data-ports="a:0,50 b:100,50" data-source="original">
+  <title>Resistor</title>
+  <desc>一般电阻符号，具体阻值另标。</desc>
+  <path d="M21 40 L79 40 L79 60 L21 60 Z" stroke="#142A39" fill="none" stroke-width="3" />
+  <path d="M0 50 L21 50 M79 50 L100 50" stroke="#142A39" fill="none" stroke-width="3" />
+</svg>

@@ -1,4 +1,4 @@
 interface:
   display_name: "工程科研绘图"
-  short_description: "绘制统计图、三维曲面和原生 Origin 工程，审查机理图与模型架构图"
-  default_prompt: "用 $engineering-figures 按我的数据或原文绘制科研图，交付可编辑源文件，逐项核对数据、标签、图例与关系方向。"
+  short_description: "绘制 Origin 数据图、工程架构和电气单线图，按用途选用设备外形或专业图形符号"
+  default_prompt: "用 $engineering-figures 按我的资料绘制科研图，按用途选择设备图标或工程符号，交付可编辑源文件并核对数据、标注和连接关系。"
