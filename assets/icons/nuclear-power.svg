@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 116 76" width="464" height="304" stroke-linecap="round" stroke-linejoin="round" data-zh="核电站" data-aliases="核电|核电厂|核能发电|核能发电站|核能发电厂|核发电|核电机组|nuclear plant|nuclear power station|nuclear generation|NPP" data-source="original">
+  <title>Nuclear Power Plant</title>
+  <path d="M28 63 Q36.4 33.72 32.35 15 L53.65 15 Q49.6 33.72 58 63 Z" fill="#EAEAEA" stroke="#111111" stroke-width="1.42" />
+  <path d="M46.0 15 L52.75 15 Q48.7 35.16 57.1 62.2 L50.05 62.2 Q44.8 29.4 46.0 15 Z" fill="#C7C7C7" stroke="none" stroke-width="1" />
+  <path d="M53.65 15 C53.65 16.325 48.882 17.4 43 17.4 C37.118 17.4 32.35 16.325 32.35 15 C32.35 13.675 37.118 12.6 43 12.6 C48.882 12.6 53.65 13.675 53.65 15 Z" fill="#FFFFFF" stroke="#111111" stroke-width="1.25" />
+  <path d="M29.4 69 L31.9 63 L34.4 69" fill="none" stroke="#111111" stroke-width="1.08" />
+  <path d="M34.95 69 L37.45 63 L39.95 69" fill="none" stroke="#111111" stroke-width="1.08" />
+  <path d="M40.5 69 L43 63 L45.5 69" fill="none" stroke="#111111" stroke-width="1.08" />
+  <path d="M46.05 69 L48.55 63 L51.05 69" fill="none" stroke="#111111" stroke-width="1.08" />
+  <path d="M51.6 69 L54.1 63 L56.6 69" fill="none" stroke="#111111" stroke-width="1.08" />
+  <path d="M3.6999999999999993 63 Q14.228 30.060000000000002 9.152000000000001 9 L35.848 9 Q30.772 30.060000000000002 41.3 63 Z" fill="#EAEAEA" stroke="#111111" stroke-width="1.42" />
+  <path d="M26.26 9 L34.72 9 Q29.644 31.68 40.172 62.2 L31.336 62.2 Q24.756 25.2 26.26 9 Z" fill="#C7C7C7" stroke="none" stroke-width="1" />
+  <path d="M35.848 9 C35.848 10.325 29.872 11.4 22.5 11.4 C15.128 11.4 9.152 10.325 9.152 9 C9.152 7.675 15.128 6.6 22.5 6.6 C29.872 6.6 35.848 7.675 35.848 9 Z" fill="#FFFFFF" stroke="#111111" stroke-width="1.25" />
+  <path d="M6.088 69 L8.588 63 L11.088 69" fill="none" stroke="#111111" stroke-width="1.08" />
+  <path d="M13.044 69 L15.544 63 L18.044 69" fill="none" stroke="#111111" stroke-width="1.08" />
+  <path d="M20 69 L22.5 63 L25 69" fill="none" stroke="#111111" stroke-width="1.08" />
+  <path d="M26.956 69 L29.456 63 L31.956 69" fill="none" stroke="#111111" stroke-width="1.08" />
+  <path d="M33.912 69 L36.412 63 L38.912 69" fill="none" stroke="#111111" stroke-width="1.08" />
+  <path d="M45 63 L45 36 C45 13 78 13 78 36 L78 63 Z" fill="#FFFFFF" stroke="#111111" stroke-width="1.62" />
+  <path d="M63 19.7 Q77.3 21.8 77.2 36 L77.2 49 L70.5 49 L70.5 35 Q70.5 24 63 19.7 Z" fill="#C7C7C7" stroke="none" stroke-width="1" />
+  <path d="M44 35 L79 35 L79 38.8 L44 38.8 Z" fill="#EAEAEA" stroke="#111111" stroke-width="1.1" />
+  <path d="M49 41 L49 47" fill="none" stroke="#111111" stroke-width="1" />
+  <path d="M87 69 L91.5 53 L94 27 L99 17 L104 27 L106.5 53 L111 69" fill="none" stroke="#111111" stroke-width="1.46" />
+  <path d="M88 28 L99 23 L110 28 L88 28" fill="none" stroke="#111111" stroke-width="1.25" />
+  <path d="M89 28 L89 32" fill="none" stroke="#111111" stroke-width="1" />
+  <path d="M87.65 30.6 L90.35 30.6" fill="none" stroke="#111111" stroke-width="1" />
+  <path d="M109 28 L109 32" fill="none" stroke="#111111" stroke-width="1" />
+  <path d="M107.65 30.6 L110.35 30.6" fill="none" stroke="#111111" stroke-width="1" />
+  <path d="M85 38 L99 33 L113 38 L85 38" fill="none" stroke="#111111" stroke-width="1.25" />
+  <path d="M86 38 L86 42" fill="none" stroke="#111111" stroke-width="1" />
+  <path d="M84.65 40.6 L87.35 40.6" fill="none" stroke="#111111" stroke-width="1" />
+  <path d="M112 38 L112 42" fill="none" stroke="#111111" stroke-width="1" />
+  <path d="M110.65 40.6 L113.35 40.6" fill="none" stroke="#111111" stroke-width="1" />
+  <path d="M94 28 L105 38 L91.5 53 L110 66" fill="none" stroke="#111111" stroke-width="1.12" />
+  <path d="M104 28 L93 38 L106.5 53 L88 66" fill="none" stroke="#111111" stroke-width="1.12" />
+  <path d="M32 48 L39 44 L86 44 L79 48 Z" fill="#EAEAEA" stroke="#111111" stroke-width="1.42" />
+  <path d="M79 48 L86 44 L86 65 L79 69 Z" fill="#C7C7C7" stroke="#111111" stroke-width="1.4" />
+  <path d="M32 48 L79 48 L79 69 L32 69 Z" fill="#FFFFFF" stroke="#111111" stroke-width="1.54" />
+  <path d="M35.5 53 L38.7 53 L38.7 63 L35.5 63 Z" fill="#424242" stroke="none" stroke-width="1" />
+  <path d="M41 53 L44.2 53 L44.2 63 L41 63 Z" fill="#424242" stroke="none" stroke-width="1" />
+  <path d="M65 53 L68.2 53 L68.2 63 L65 63 Z" fill="#424242" stroke="none" stroke-width="1" />
+  <path d="M70.5 53 L73.7 53 L73.7 63 L70.5 63 Z" fill="#424242" stroke="none" stroke-width="1" />
+  <path d="M47.5 48 L62.5 48 L62.5 69 L47.5 69 Z" fill="#EAEAEA" stroke="#111111" stroke-width="1.16" />
+  <path d="M55.8 50.5 L50.2 59.3 L54.2 59.3 L52.6 66.5 L59.8 56.9 L55.8 56.9 L58.2 50.5 Z" fill="#111111" stroke="none" stroke-width="1" />
+  <path d="M3 69.5 L113 69.5" fill="none" stroke="#111111" stroke-width="1.7" />
+</svg>

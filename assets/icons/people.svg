@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 104 70" width="416" height="280" stroke-linecap="round" stroke-linejoin="round" data-zh="人群" data-aliases="人群图标|多人|多个小人|人群小人|用户群体|用户群|住户群|人群组|建筑内人员|室内人员|居住人群|居民群体|建筑使用人群|人员群体|群体|建筑使用者群体|occupant group|group of people|residents|users|person group|building occupants|crowd" data-source="original">
+  <title>Occupants</title>
+  <path d="M4 53 L5 43 Q6 36 15 33 L19 31 L19 26 L29 26 L29 31 L33 33 Q42 36 43 43 L44 53 Z" fill="#C7C7C7" stroke="#111111" stroke-width="1.53" />
+  <path d="M19 31 Q24 41.5 29 31 L29 24 L19 24 Z" fill="#FFFFFF" stroke="#111111" stroke-width="1.18" />
+  <path d="M14 20 C14 6 34 6 34 20 Q34 32 24 33 Q14 32 14 20 Z" fill="#FFFFFF" stroke="#111111" stroke-width="1.53" />
+  <path d="M60 53 L61 43 Q62 36 71 33 L75 31 L75 26 L85 26 L85 31 L89 33 Q98 36 99 43 L100 53 Z" fill="#C7C7C7" stroke="#111111" stroke-width="1.53" />
+  <path d="M75 31 Q80 41.5 85 31 L85 24 L75 24 Z" fill="#FFFFFF" stroke="#111111" stroke-width="1.18" />
+  <path d="M70 20 C70 6 90 6 90 20 Q90 32 80 33 Q70 32 70 20 Z" fill="#FFFFFF" stroke="#111111" stroke-width="1.53" />
+  <path d="M14 20 Q14 10 24 10 Q34 10 34 20 Q28 19 26 16 Q22 19 14 20 Z" fill="#424242" stroke="#111111" stroke-width="1.22" />
+  <path d="M70 19 C70 7 90 6 90 20 L92 30 L86 31 Q91 24 88 19 Q83 18 80 14 Q78 18 72 20 Q71 26 74 30 L68 29 Z" fill="#424242" stroke="#111111" stroke-width="1.22" />
+  <path d="M14 53 L14 45" fill="none" stroke="#111111" stroke-width="1.24" />
+  <path d="M90 53 L90 45" fill="none" stroke="#111111" stroke-width="1.24" />
+  <path d="M25 65 L26 52 Q27 41 37 38 L46 35 L46 27 L58 27 L58 35 L67 38 Q77 41 78 52 L79 65 Z" fill="#EAEAEA" stroke="#111111" stroke-width="1.82" />
+  <path d="M63 37.5 L67 39 Q76 42 77.1 52 L78 64 L69 64 L69 54 Q69 44 63 37.5 Z" fill="#C7C7C7" stroke="none" stroke-width="1" />
+  <path d="M45 35 Q52 47 59 35 L58 26 L46 26 Z" fill="#FFFFFF" stroke="#111111" stroke-width="1.4" />
+  <path d="M39.8 15 C39.8 -1 64.2 -1 64.2 15 L63.7 20 Q62 31 52 32 Q42 31 40.3 20 Z" fill="#FFFFFF" stroke="#111111" stroke-width="1.82" />
+  <path d="M39.8 16 Q38 3 52 3 Q65.5 3 64.2 16 Q59 15 56 11 Q50 15 39.8 16 Z" fill="#424242" stroke="#111111" stroke-width="1.4" />
+  <path d="M36.5 65 L36.5 53" fill="none" stroke="#111111" stroke-width="1.45" />
+  <path d="M67.5 65 L67.5 53" fill="none" stroke="#111111" stroke-width="1.45" />
+</svg>

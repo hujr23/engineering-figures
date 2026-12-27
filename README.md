@@ -26,16 +26,19 @@ python scripts/demo_symbols.py --out results/diagrams
 
 ## 工程设备素材库
 
-[浏览独立 SVG](assets/icons/) · [按名称检索、在图中调用与新增图标](references/icons.md)
+[浏览独立 SVG](assets/icons/) · [draw.io 设备与人物库](examples/engineering-icons.xml) · [按名称检索、在图中调用与新增图标](references/icons.md)
 
-首批 17 个原创图标包括建筑群、车网互动充电桩、光伏、热泵、储能罐和数据中心等。图标采用透明背景，和标签、公式、连线分开。可在 PowerPoint 中插入 SVG，也可生成 draw.io 自定义图形库。
+24 个原创图标覆盖电源与电网、储能与氢能、供热与制冷、建筑与人居。氢基建筑可以分别选用制氢电解槽和氢燃料电池。水电站、集中式光伏电站、核电站各有独立图标。表示建筑使用者时可选单人或人群。图标背景透明，标签、公式和连线独立添加。可直接在 PowerPoint 中插入 SVG，或在 draw.io 中载入上面的 XML。
 
 ![工程设备图标预览](examples/device-icons.png)
 
 ```sh
 python scripts/device_icons.py list
+python scripts/device_icons.py list 氢基建筑
+python scripts/device_icons.py get 集中光伏站
 python scripts/device_icons.py get "充电桩"
 python scripts/device_icons.py drawio results/devices.xml
+python scripts/demo_icons.py --out results/device-gallery
 ```
 
 ## 第二版 · 选图与核验

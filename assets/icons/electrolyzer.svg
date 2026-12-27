@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 108 72" width="432" height="288" stroke-linecap="round" stroke-linejoin="round" data-zh="制氢电解槽" data-aliases="电解槽|氢电解槽|氢的电解槽|水电解槽|电解水制氢|电解制氢|电解制氢槽|电解水制氢装置|氢基建筑电解槽|电解制氢设备|电解器|电解水|electrolyser|hydrogen electrolyzer|hydrogen electrolyser|water electrolyser|H2 electrolyzer|electrolysis|water electrolysis" data-source="original">
+  <title>Water Electrolyzer</title>
+  <path d="M57.7 4 L62.3 4 L62.3 10 L57.7 10 Z" fill="#C7C7C7" stroke="#111111" stroke-width="1.15" />
+  <path d="M56 3 L64 3 L64 5.4 L56 5.4 Z" fill="#FFFFFF" stroke="#111111" stroke-width="1.15" />
+  <path d="M52 44 L52 16 C52 6 68 6 68 16 L68 44 Z" fill="#FFFFFF" stroke="#111111" stroke-width="1.55" />
+  <path d="M62 10 Q67.2 11 67.2 16 L67.2 39 L62 39 Z" fill="#C7C7C7" stroke="none" stroke-width="1" />
+  <path d="M52 17 L68 17" fill="none" stroke="#111111" stroke-width="1.05" />
+  <path d="M52 21 L68 21" fill="none" stroke="#111111" stroke-width="0.95" />
+  <path d="M81.7 4 L86.3 4 L86.3 10 L81.7 10 Z" fill="#C7C7C7" stroke="#111111" stroke-width="1.15" />
+  <path d="M80 3 L88 3 L88 5.4 L80 5.4 Z" fill="#FFFFFF" stroke="#111111" stroke-width="1.15" />
+  <path d="M76 44 L76 16 C76 6 92 6 92 16 L92 44 Z" fill="#FFFFFF" stroke="#111111" stroke-width="1.55" />
+  <path d="M86 10 Q91.2 11 91.2 16 L91.2 39 L86 39 Z" fill="#C7C7C7" stroke="none" stroke-width="1" />
+  <path d="M76 17 L92 17" fill="none" stroke="#111111" stroke-width="1.05" />
+  <path d="M76 21 L92 21" fill="none" stroke="#111111" stroke-width="0.95" />
+  <path d="M26 30 L26 19 Q26 13 32 13 L52 13" fill="none" stroke="#111111" stroke-width="4.65" />
+  <path d="M26 30 L26 19 Q26 13 32 13 L52 13" fill="none" stroke="#FFFFFF" stroke-width="2.25" />
+  <path d="M92 20 L98 20 Q102 20 102 24 L102 39 Q102 43 98 43 L91 43" fill="none" stroke="#111111" stroke-width="4.7" />
+  <path d="M92 20 L98 20 Q102 20 102 24 L102 39 Q102 43 98 43 L91 43" fill="none" stroke="#FFFFFF" stroke-width="2.3" />
+  <path d="M39 10.1 L42 10.1 L42 15.9 L39 15.9 Z" fill="#EAEAEA" stroke="#111111" stroke-width="1.1" />
+  <path d="M99 29 L105 29 L105 32 L99 32 Z" fill="#EAEAEA" stroke="#111111" stroke-width="1.1" />
+  <path d="M13 53 L27 53 L27 64 L13 64 Z" fill="#424242" stroke="#111111" stroke-width="1.3" />
+  <path d="M78 53 L92 53 L92 64 L78 64 Z" fill="#424242" stroke="#111111" stroke-width="1.3" />
+  <path d="M6 63 L99 63 L99 67.5 L6 67.5 Z" fill="#EAEAEA" stroke="#111111" stroke-width="1.5" />
+  <path d="M3 68 L103 68" fill="none" stroke="#111111" stroke-width="1.6" />
+  <path d="M79 24 L85 24 C100 24 100 60 85 60 L79 60 Z" fill="#C7C7C7" stroke="#111111" stroke-width="1.55" />
+  <path d="M90.3 42 C90.3 51.941 85.241 60 79 60 C72.759 60 67.7 51.941 67.7 42 C67.7 32.059 72.759 24 79 24 C85.241 24 90.3 32.059 90.3 42 Z" fill="#FFFFFF" stroke="#111111" stroke-width="1.4" />
+  <path d="M24 26 L77 26 C91 26 91 58 77 58 L24 58 Z" fill="#EAEAEA" stroke="#111111" stroke-width="1.35" />
+  <path d="M30 45 L86.6 45 Q85 57.5 77 57.5 L27 57.5 Z" fill="#C7C7C7" stroke="none" stroke-width="1" />
+  <path d="M32 26 C45.4 26 45.4 58 32 58" fill="none" stroke="#111111" stroke-width="1.03" />
+  <path d="M36 26 C49.4 26 49.4 58 36 58" fill="none" stroke="#111111" stroke-width="1.03" />
+  <path d="M40 26 C53.4 26 53.4 58 40 58" fill="none" stroke="#111111" stroke-width="1.03" />
+  <path d="M44 26 C57.4 26 57.4 58 44 58" fill="none" stroke="#111111" stroke-width="1.03" />
+  <path d="M48 26 C61.4 26 61.4 58 48 58" fill="none" stroke="#111111" stroke-width="1.03" />
+  <path d="M52 26 C65.4 26 65.4 58 52 58" fill="none" stroke="#111111" stroke-width="1.03" />
+  <path d="M56 26 C69.4 26 69.4 58 56 58" fill="none" stroke="#111111" stroke-width="1.03" />
+  <path d="M60 26 C73.4 26 73.4 58 60 58" fill="none" stroke="#111111" stroke-width="1.03" />
+  <path d="M64 26 C77.4 26 77.4 58 64 58" fill="none" stroke="#111111" stroke-width="1.03" />
+  <path d="M68 26 C81.4 26 81.4 58 68 58" fill="none" stroke="#111111" stroke-width="1.03" />
+  <path d="M72 26 C85.4 26 85.4 58 72 58" fill="none" stroke="#111111" stroke-width="1.03" />
+  <path d="M76 26 C89.4 26 89.4 58 76 58" fill="none" stroke="#111111" stroke-width="1.03" />
+  <path d="M32 30 L87 30 L87 32.5 L32 32.5 Z" fill="#FFFFFF" stroke="#111111" stroke-width="1.03" />
+  <path d="M86 29.15 L89.6 29.15 L89.6 33.35 L86 33.35 Z" fill="#C7C7C7" stroke="#111111" stroke-width="1.04" />
+  <path d="M35 40.6 L91 40.6 L91 43.1 L35 43.1 Z" fill="#FFFFFF" stroke="#111111" stroke-width="1.03" />
+  <path d="M90 39.75 L93.6 39.75 L93.6 43.95 L90 43.95 Z" fill="#C7C7C7" stroke="#111111" stroke-width="1.04" />
+  <path d="M33 51.3 L88 51.3 L88 53.8 L33 53.8 Z" fill="#FFFFFF" stroke="#111111" stroke-width="1.03" />
+  <path d="M87 50.45 L90.6 50.45 L90.6 54.65 L87 54.65 Z" fill="#C7C7C7" stroke="#111111" stroke-width="1.04" />
+  <path d="M19 23 L25 23 C43.7 23 43.7 61 25 61 L19 61 Z" fill="#C7C7C7" stroke="#111111" stroke-width="1.55" />
+  <path d="M34.2 42 C34.2 52.493 27.574 61 19.4 61 C11.226 61 4.6 52.493 4.6 42 C4.6 31.507 11.226 23 19.4 23 C27.574 23 34.2 31.507 34.2 42 Z" fill="#FFFFFF" stroke="#111111" stroke-width="1.6" />
+  <path d="M29.9 42 C29.9 49.732 25.199 56 19.4 56 C13.601 56 8.9 49.732 8.9 42 C8.9 34.268 13.601 28 19.4 28 C25.199 28 29.9 34.268 29.9 42 Z" fill="#EAEAEA" stroke="#111111" stroke-width="1.05" />
+  <path d="M33.05 42 C33.05 42.58 32.58 43.05 32 43.05 C31.42 43.05 30.95 42.58 30.95 42 C30.95 41.42 31.42 40.95 32 40.95 C32.58 40.95 33.05 41.42 33.05 42 Z" fill="#111111" stroke="none" stroke-width="1.35" />
+  <path d="M29.36 53.667 C29.36 54.247 28.889 54.717 28.31 54.717 C27.73 54.717 27.26 54.247 27.26 53.667 C27.26 53.087 27.73 52.617 28.31 52.617 C28.889 52.617 29.36 53.087 29.36 53.667 Z" fill="#111111" stroke="none" stroke-width="1.35" />
+  <path d="M20.45 58.5 C20.45 59.08 19.98 59.55 19.4 59.55 C18.82 59.55 18.35 59.08 18.35 58.5 C18.35 57.92 18.82 57.45 19.4 57.45 C19.98 57.45 20.45 57.92 20.45 58.5 Z" fill="#111111" stroke="none" stroke-width="1.35" />
+  <path d="M11.54 53.667 C11.54 54.247 11.07 54.717 10.49 54.717 C9.911 54.717 9.44 54.247 9.44 53.667 C9.44 53.087 9.911 52.617 10.49 52.617 C11.07 52.617 11.54 53.087 11.54 53.667 Z" fill="#111111" stroke="none" stroke-width="1.35" />
+  <path d="M7.85 42 C7.85 42.58 7.38 43.05 6.8 43.05 C6.22 43.05 5.75 42.58 5.75 42 C5.75 41.42 6.22 40.95 6.8 40.95 C7.38 40.95 7.85 41.42 7.85 42 Z" fill="#111111" stroke="none" stroke-width="1.35" />
+  <path d="M11.54 30.333 C11.54 30.913 11.07 31.383 10.49 31.383 C9.911 31.383 9.44 30.913 9.44 30.333 C9.44 29.753 9.911 29.283 10.49 29.283 C11.07 29.283 11.54 29.753 11.54 30.333 Z" fill="#111111" stroke="none" stroke-width="1.35" />
+  <path d="M20.45 25.5 C20.45 26.08 19.98 26.55 19.4 26.55 C18.82 26.55 18.35 26.08 18.35 25.5 C18.35 24.92 18.82 24.45 19.4 24.45 C19.98 24.45 20.45 24.92 20.45 25.5 Z" fill="#111111" stroke="none" stroke-width="1.35" />
+  <path d="M29.36 30.333 C29.36 30.913 28.889 31.383 28.31 31.383 C27.73 31.383 27.26 30.913 27.26 30.333 C27.26 29.753 27.73 29.283 28.31 29.283 C28.889 29.283 29.36 29.753 29.36 30.333 Z" fill="#111111" stroke="none" stroke-width="1.35" />
+  <path d="M19.4 32.5 C18.2 36 13.5 40 13.5 44.2 C13.5 52.4 25.3 52.4 25.3 44.2 C25.3 40.2 21 36.7 19.4 32.5 Z" fill="#424242" stroke="#111111" stroke-width="1.05" />
+  <path d="M16.4 44 Q16.4 46.3 18.4 47" fill="none" stroke="#FFFFFF" stroke-width="1.3" />
+</svg>

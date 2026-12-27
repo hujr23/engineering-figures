@@ -11,6 +11,32 @@ import device_icons as icons
 from diagram import Board
 
 class DeviceAssets(unittest.TestCase):
+    def test_energy_and_occupant_queries(self):
+        cases = {
+            "electrolyzer": ["氢的电解槽", "电解槽", "water electrolyser"],
+            "hydrogen-fuel-cell": ["氢燃料电池", "H₂ fuel cell", "fuel cell stack"],
+            "hydropower": ["水电", "水电站", "hydroelectric power plant"],
+            "solar-farm": ["集中光伏站", "集中式光伏电站", "utility-scale PV"],
+            "distributed-pv": ["分布式光伏", "solar panel"],
+            "nuclear-power": ["核电", "核电站", "核电厂", "nuclear plant"],
+            "nuclear-heat": ["核能供热", "核供热", "nuclear heating"],
+            "person": ["小人", "住户", "occupant"],
+            "people": ["人群", "用户群", "occupants"],
+        }
+        for key, queries in cases.items():
+            for query in queries:
+                with self.subTest(query=query):
+                    self.assertEqual(icons.get(query).id, key)
+        self.assertTrue({"electrolyzer", "hydrogen-fuel-cell"} <=
+                        {item.id for item in icons.search("氢基建筑")})
+
+    def test_gallery_includes_unassigned_assets_once(self):
+        from demo_icons import rows
+        keys = {icon.id for icon in icons.catalog()} | {f"extra-{i}" for i in range(9)}
+        groups = list(rows(keys))
+        self.assertCountEqual([i for _, _, group in groups for i in group], keys)
+        self.assertTrue(all(0 < len(group) <= 6 for _, _, group in groups))
+
     def test_names_and_geometry(self):
         self.assertEqual(icons.get("充电桩").id,"v2g")
         self.assertEqual(icons.get("Building").id,"buildings")
